@@ -14,3 +14,5 @@ The app package contains the following -
 ## Checklist App data storage 
 
 Your Microsoft 365 subscription is leveraged to store the data collected as part of the Checklist app in form of Checklist question & options, Checklist responses and Checklist results.
+
+Note: Checklist app is currently not supported for customers with M365 billing region as Canada, South Africa and United Arab Emirates because of data residency issues.
