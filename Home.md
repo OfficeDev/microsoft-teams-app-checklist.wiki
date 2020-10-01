@@ -7,3 +7,7 @@ Checklist is a custom [Teams message extension](https://docs.microsoft.com/en-us
 * [Solution overview](Solution-overview)
 * Deploying the app
     * [Deployment guide](Deployment-guide)
+    * [Troubleshooting](Troubleshooting)
+    * [Continuous Deployment](Continuous-deployment)
+* [Extending Checklist App Template](Taking-it-further)
+* [FAQs](Frequently-asked-questions)

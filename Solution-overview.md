@@ -2,7 +2,7 @@ Checklist app uses your Microsoft 365 subscription to host the app and to store 
 
 ## Checklist App package
 
-The Checklist message extension app is implemented as a React application. Checklist app views are built using UI components from [NorthStar UI](https://github.com/stardust-ui/react) and [Office UI Fabric React](https://github.com/OfficeDev/office-ui-fabric-react).
+The Checklist message extension app is implemented as a React application. Checklist app views are built using UI components from [NorthStar UI](https://fluentsite.z22.web.core.windows.net/) and [Office UI Fabric React](https://github.com/OfficeDev/office-ui-fabric-react).
 
 The app package contains the following -
 
